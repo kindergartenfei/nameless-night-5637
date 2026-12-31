@@ -36,11 +36,11 @@ function clearFilters() {
   <div class="wrap">
     <section class="masthead" aria-labelledby="title">
       <h1 id="title">
-        <span class="line">[博客名]</span>
-        <span class="line sub"><span class="slash" aria-hidden="true">／</span>[一句话说明你写什么]</span>
+        <span class="line">慢读札记</span>
+        <span class="line sub"><span class="slash" aria-hidden="true">／</span>写代码、读书和慢慢想清楚的事</span>
       </h1>
       <p class="intro">
-        [在这里用两三句话介绍你自己和这个博客。比如你是做什么的、通常写哪些主题、多久更新一次。]
+        我是林一，一名前端开发者。这里主要写前端技术、读书笔记和一些工作里的思考，大概每两周更新一篇。
       </p>
     </section>
 

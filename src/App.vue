@@ -9,7 +9,7 @@ const route = useRoute()
 watch(
   () => route.meta.title,
   (t) => {
-    if (t) document.title = `${t} · [博客名]`
+    if (t) document.title = `${t} · 慢读札记`
   },
   { immediate: true },
 )
@@ -19,7 +19,7 @@ watch(
   <a class="skip" href="#main">跳到正文</a>
   <header class="site-header">
     <div class="wrap bar">
-      <RouterLink to="/" class="brand">[博客名]</RouterLink>
+      <RouterLink to="/" class="brand">慢读札记</RouterLink>
       <nav aria-label="主导航">
         <RouterLink
           to="/"
@@ -58,7 +58,7 @@ watch(
 
   <footer class="site-footer">
     <div class="wrap foot">
-      <p>© 2026 [作者名]</p>
+      <p>© 2026 林一</p>
       <a href="#main">回到顶部</a>
     </div>
   </footer>

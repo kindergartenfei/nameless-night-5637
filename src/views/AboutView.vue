@@ -1,14 +1,13 @@
 <template>
   <div class="wrap about">
-    <div class="portrait" role="img" aria-label="头像占位">[头像]</div>
+    <div class="portrait" role="img" aria-label="林一的头像">林</div>
     <div class="text">
       <h1><span class="slash" aria-hidden="true">／</span>关于</h1>
-      <p class="lead">[你好，我是作者名。用一句话说清你是谁。]</p>
-      <p>[第二段：你在做什么工作，或者正在研究什么。写具体的事情，而不是形容词。]</p>
-      <p>[第三段：这个博客为什么存在，你希望读的人带走什么。]</p>
+      <p class="lead">你好，我是林一，一个写代码的人，也喜欢把想法写下来。</p>
+      <p>白天做前端开发，主要和网页、组件和各种构建工具打交道；业余时间在读一些关于设计和写作的书，偶尔折腾自己的小工具。</p>
+      <p>这个博客是我的笔记本：记录踩过的坑、读到的好东西，以及花了很久才想明白的事。如果其中某一篇刚好帮你省下一点时间，那就很好了。</p>
       <h2>联系</h2>
-      <p class="contact">[你的邮箱]</p>
-      <p class="note">把上面的方括号文字替换成你的真实信息，联系方式可以改成 mailto 链接。</p>
+      <p class="contact"><a href="mailto:hello@example.com">hello@example.com</a></p>
     </div>
   </div>
 </template>
@@ -28,7 +27,7 @@
   background: var(--surface);
   border: 2px solid var(--ink);
   font-family: var(--serif);
-  font-size: 1.25rem;
+  font-size: clamp(3rem, 10vw, 6rem);
   color: var(--muted);
 }
 h1 {
@@ -49,10 +48,6 @@ h1 .slash {
 h2 {
   font-size: 1.3rem;
   margin: 2.5rem 0 0.75rem;
-}
-.note {
-  font-size: 0.85rem;
-  color: var(--muted);
 }
 @media (max-width: 760px) {
   .about {

@@ -15,8 +15,8 @@ const older = computed(() => (index.value >= 0 ? posts.value[index.value + 1] : 
 watch(
   [post, status],
   () => {
-    if (post.value) document.title = `${post.value.title} · [博客名]`
-    else if (status.value === 'ready') document.title = '找不到文章 · [博客名]'
+    if (post.value) document.title = `${post.value.title} · 慢读札记`
+    else if (status.value === 'ready') document.title = '找不到文章 · 慢读札记'
   },
   { immediate: true },
 )
