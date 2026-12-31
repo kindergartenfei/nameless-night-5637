@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "start-here",
+    "title": "从这里开始：把示例文章换成你自己的",
+    "date": "2026-12-24",
+    "tags": ["使用说明"],
+    "excerpt": "这几篇是示例文章，内容是这个博客模板本身的说明。读完就可以删掉，换成你自己写的东西。",
+    "body": [
+      { "type": "p", "text": "你现在看到的所有文章都是示例。它们不是虚构的日记，而是这个模板的使用说明，所以读起来不会误导任何人。" },
+      { "type": "h2", "text": "需要替换的地方" },
+      { "type": "p", "text": "页面上所有用方括号包起来的文字都是占位，比如 [博客名]、[作者名]、[你的邮箱]。在 src 目录里搜索方括号，逐个换成真实信息即可。" },
+      { "type": "p", "text": "文章本身存放在 public/posts.json。删掉这几篇，按同样的格式写入你的文章，刷新页面就能看到。" },
+      { "type": "quote", "text": "占位内容宁可难看一点，也不要假装成真的。" }
+    ]
+  },
+  {
+    "slug": "post-format",
+    "title": "一篇文章的数据长什么样",
+    "date": "2026-12-20",
+    "tags": ["使用说明", "数据"],
+    "excerpt": "每篇文章是一个 JSON 对象：slug、标题、日期、标签、摘要，再加一组正文块。",
+    "body": [
+      { "type": "p", "text": "slug 决定文章的地址，例如 /posts/post-format。它需要唯一，建议只用小写字母和连字符。" },
+      { "type": "p", "text": "正文由若干块组成，每块有 type 和 text 两个字段。目前支持 p（段落）、h2（小标题）、quote（引用）和 code（代码）。" },
+      { "type": "code", "text": "{\n  \"slug\": \"my-first-post\",\n  \"title\": \"我的第一篇文章\",\n  \"date\": \"2027-01-01\",\n  \"tags\": [\"随笔\"],\n  \"excerpt\": \"一句话摘要\",\n  \"body\": [{ \"type\": \"p\", \"text\": \"正文……\" }]\n}" },
+      { "type": "p", "text": "文章编号按日期自动生成，最新的一篇编号最大。阅读时长按每分钟约 400 字估算。" }
+    ]
+  },
+  {
+    "slug": "typography",
+    "title": "标题、引用和代码块的排版",
+    "date": "2026-12-15",
+    "tags": ["排版"],
+    "excerpt": "正文用无衬线体保证长文可读，标题用衬线体给页面一点性格。这篇顺便展示各种正文块的样子。",
+    "body": [
+      { "type": "p", "text": "标题使用系统自带的宋体或思源宋体，正文使用系统无衬线字体。这样不需要加载任何网络字体，国内访问也不会卡在字体上。" },
+      { "type": "h2", "text": "引用" },
+      { "type": "quote", "text": "引用块左侧是一条朱红色的竖线，这是整个博客唯一的强调色。" },
+      { "type": "h2", "text": "代码" },
+      { "type": "code", "text": "function readingMinutes(body) {\n  const chars = body.reduce((n, b) => n + b.text.length, 0)\n  return Math.max(1, Math.round(chars / 400))\n}" },
+      { "type": "p", "text": "代码块可以横向滚动，不会把手机页面撑破。" }
+    ]
+  },
+  {
+    "slug": "theme-toggle",
+    "title": "深浅两种主题是怎么切换的",
+    "date": "2026-12-08",
+    "tags": ["实现"],
+    "excerpt": "第一次访问时跟随系统设置，之后记住你的选择。所有颜色都是 CSS 变量。",
+    "body": [
+      { "type": "p", "text": "index.html 里有一小段内联脚本，在页面渲染之前读取 localStorage 或系统偏好，避免刷新时先闪一下白屏。" },
+      { "type": "p", "text": "颜色全部定义在 style.css 顶部的 CSS 变量里。想换配色，只需要改那几行。" },
+      { "type": "code", "text": ":root {\n  --bg: #f3efe6;\n  --ink: #1b1914;\n  --accent: #c2321a;\n}" }
+    ]
+  },
+  {
+    "slug": "deploy",
+    "title": "部署到静态托管",
+    "date": "2026-11-30",
+    "tags": ["部署"],
+    "excerpt": "运行 npm run build，把 dist 目录上传到任意静态托管服务即可。",
+    "body": [
+      { "type": "p", "text": "构建产物在 dist 目录。因为使用了 HTML5 history 路由，托管服务需要把所有找不到的路径回退到 index.html。" },
+      { "type": "code", "text": "npm run build\nnpm run preview  # 本地预览构建结果" },
+      { "type": "p", "text": "如果托管服务不支持回退配置，可以把 src/router.js 里的 createWebHistory 换成 createWebHashHistory。" }
+    ]
+  }
+]

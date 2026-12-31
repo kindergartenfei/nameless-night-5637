@@ -1,9 +1,10 @@
 {
-  "name": "astro-portfolio",
+  "name": "personal-blog",
   "installCommand": "npm ci",
   "buildCommand": "npm run build",
   "assets": {
     "directory": "./dist",
-    "notFoundStrategy": "404Page"
+    // Vue Router 使用 history 模式，未匹配的路径回退到 index.html，由前端路由处理（含 404 页）
+    "notFoundStrategy": "singlePageApplication"
   }
 }

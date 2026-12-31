@@ -1,0 +1,168 @@
+/*
+  调色：纸色底 + 墨色字 + 一个朱红强调色。
+  朱红只用于标志性的斜杠记号、链接悬停、引用竖线和焦点框。
+*/
+:root {
+  --bg: #f3efe6;
+  --surface: #e9e3d6;
+  --ink: #1b1914;
+  --muted: #5c564d;
+  --line: #cfc7b7;
+  --accent: #c2321a;
+
+  --serif: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', 'SimSun', serif;
+  --sans: system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+  --mono: ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace;
+
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --max: 72rem;
+}
+
+[data-theme='dark'] {
+  --bg: #15130f;
+  --surface: #211e18;
+  --ink: #ece5d6;
+  --muted: #a39b8c;
+  --line: #3a352c;
+  --accent: #ff7a5c;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: light dark;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  transition: background-color 0.25s, color 0.25s;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--serif);
+  font-weight: 900;
+  line-height: 1.15;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+a[href],
+button:not(:disabled),
+summary,
+label[for] {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.wrap {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+/* 标志性记号：朱红斜杠，用在编号和区块标签前 */
+.slash {
+  color: var(--accent);
+  font-family: var(--serif);
+  font-weight: 400;
+  margin: 0 0.15em;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.btn {
+  font: inherit;
+  font-size: 0.95rem;
+  min-height: 44px;
+  padding: 0.5rem 1.1rem;
+  border: 2px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  border-radius: 2px;
+  transition: background-color 0.15s, color 0.15s, transform 0.1s;
+}
+
+.btn:hover {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.state {
+  padding: 4rem 0;
+  max-width: 36rem;
+}
+
+.state h2 {
+  font-size: 1.6rem;
+  margin-bottom: 0.75rem;
+}
+
+.state p {
+  color: var(--muted);
+  margin-bottom: 1.25rem;
+}
+
+/* 路由切换：短促的位移淡入，用来提示"换了一页" */
+.page-enter-active,
+.page-leave-active {
+  transition: opacity 0.22s ease, transform 0.22s ease;
+}
+
+.page-enter-from {
+  opacity: 0;
+  transform: translateY(12px);
+}
+
+.page-leave-to {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
