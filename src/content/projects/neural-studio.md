@@ -1,20 +1,20 @@
 ---
-title: ESA Pages Studio
-description: A focused, lightweight workspace for creators.
+title: ESA Pages 工作室
+description: 为创作者打造的专注、轻量的工作空间。
 date: 2026-09-20
 repoURL: ""
 ---
 
-## Project overview
+## 项目概述
 
-A focused, lightweight workspace for creators. This demo project brings design, engineering, and user experience together.
+为创作者打造的专注、轻量的工作空间。这是一个示例项目，融合了设计、工程与用户体验。
 
-## My contribution
+## 我的工作
 
-- Define use cases and core interactions.
-- Create reusable visual guidelines.
-- Develop prototypes into accessible web experiences.
+- 梳理使用场景，定义核心交互。
+- 建立可复用的视觉规范。
+- 将原型开发为易用、无障碍的 Web 体验。
 
-## Make it your own
+## 改成你自己的
 
-Update the title, date, description, and project links in this Markdown file. Astro validates the content fields, and the theme generates project listings and detail pages.
+修改这个 Markdown 文件中的标题、日期、简介和项目链接即可。Astro 会校验内容字段，主题会自动生成项目列表和详情页。

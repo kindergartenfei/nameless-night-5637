@@ -1,20 +1,20 @@
 ---
-title: ESA Pages Design System
-description: A shared design language for better products.
+title: ESA Pages 设计系统
+description: 一套共享的设计语言，帮助打造更好的产品。
 date: 2026-09-20
 repoURL: ""
 ---
 
-## Project overview
+## 项目概述
 
-A shared design language for better products. This demo project brings design, engineering, and user experience together.
+一套共享的设计语言，帮助打造更好的产品。这是一个示例项目，融合了设计、工程与用户体验。
 
-## My contribution
+## 我的工作
 
-- Define use cases and core interactions.
-- Create reusable visual guidelines.
-- Develop prototypes into accessible web experiences.
+- 梳理使用场景，定义核心交互。
+- 建立可复用的视觉规范。
+- 将原型开发为易用、无障碍的 Web 体验。
 
-## Make it your own
+## 改成你自己的
 
-Update the title, date, description, and project links in this Markdown file. Astro validates the content fields, and the theme generates project listings and detail pages.
+修改这个 Markdown 文件中的标题、日期、简介和项目链接即可。Astro 会校验内容字段，主题会自动生成项目列表和详情页。

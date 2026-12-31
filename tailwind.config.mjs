@@ -9,8 +9,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ["Inter", ...defaultTheme.fontFamily.sans],
-        serif: ["Lora", ...defaultTheme.fontFamily.serif],
+        sans: ["Inter", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", ...defaultTheme.fontFamily.sans],
+        serif: ["Lora", "Songti SC", "Noto Serif SC", "Source Han Serif SC", "SimSun", ...defaultTheme.fontFamily.serif],
       },
     },
   },

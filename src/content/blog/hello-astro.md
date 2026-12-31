@@ -1,23 +1,23 @@
 ---
-title: Focus on content and let the framework do the rest
-description: Maintain your digital space with Astro content collections.
+title: 专注内容，其余交给框架
+description: 用 Astro 内容集合（Content Collections）打理你的个人站点。
 date: 2026-09-28
 ---
 
-## Content as code
+## 内容即代码
 
-Each post is a Markdown file. Put its title, description, and date in frontmatter, then focus on the story.
+每篇文章就是一个 Markdown 文件。把标题、简介和日期写在 frontmatter 里，然后专心写正文就好。
 
 ```yaml
-title: My first post
-description: An idea worth sharing
+title: 我的第一篇文章
+description: 一个值得分享的想法
 date: 2026-09-28
 ```
 
-## Built-in capabilities
+## 内置功能
 
-Astro generates static pages. The theme provides post indexes, project listings, light and dark modes, and page transitions. Set your site URL to enable RSS and sitemap generation.
+Astro 会生成纯静态页面。主题自带文章索引、项目列表、浅色/深色模式和页面过渡动画。设置站点地址后，还会自动生成 RSS 和 sitemap。
 
-## Deploy to ESA
+## 部署到 ESA
 
-Run `npm ci` and `npm run build`, then publish `dist` as static assets. The site URL is empty by default. Set a fixed domain in `astro.config.mjs` to enable RSS, sitemap, and canonical URLs. No environment variable is needed.
+执行 `npm ci` 和 `npm run build`，然后把 `dist` 目录作为静态资源发布即可。站点地址默认为空，在 `astro.config.mjs` 中填入固定域名后会启用 RSS、sitemap 和 canonical 链接，无需配置任何环境变量。

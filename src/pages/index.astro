@@ -33,24 +33,24 @@ const work = await Promise.all(
 <PageLayout title={HOME.TITLE} description={HOME.DESCRIPTION}>
   <Container>
     <h1 class="animate mb-6 text-3xl font-semibold text-black dark:text-white">
-      Hi, I'm Alex <span class="text-xl">👋🏻</span>
+      你好，我是 Alex <span class="text-xl">👋🏻</span>
     </h1>
     <div class="space-y-16">
       <section>
         <article class="space-y-4">
-          <p class="animate">I'm Alex, an independent developer and digital experience designer. I create simple, useful products at the intersection of design and technology.</p>
-          <p class="animate">Great products start with curiosity and take shape through thoughtful details. This is a collection of my projects, experiences, and ideas.</p>
-          <p class="animate">Built with <Link href="https://github.com/markhorn-dev/astro-nano" external>Astro Nano</Link>. Posts and projects are generated from Markdown. The profile, experience, and projects shown here are demo content.</p>
+          <p class="animate">我是 Alex，一名独立开发者和数字体验设计师，在设计与技术的交汇处打造简洁、实用的产品。</p>
+          <p class="animate">好的产品始于好奇心，成于对细节的用心。这里记录了我的项目、经历和想法。</p>
+          <p class="animate">本站基于 <Link href="https://github.com/markhorn-dev/astro-nano" external>Astro Nano</Link> 构建，文章和项目由 Markdown 生成。页面中的个人简介、经历和项目均为示例内容。</p>
         </article>
       </section>
 
       <section class="animate space-y-6">
         <div class="flex flex-wrap gap-y-2 items-center justify-between">
           <h2 class="font-semibold text-black dark:text-white">
-            Recent writing
+            最新文章
           </h2>
           <Link href="/blog">
-            All posts
+            全部文章
           </Link>
         </div>
         <ul class="flex flex-col gap-4">
@@ -65,10 +65,10 @@ const work = await Promise.all(
       <section class="animate space-y-6">
         <div class="flex flex-wrap gap-y-2 items-center justify-between">
           <h2 class="font-semibold text-black dark:text-white">
-            Work experience
+            工作经历
           </h2>
           <Link href="/work">
-            All experience
+            全部经历
           </Link>
         </div>
         <ul class="flex flex-col space-y-4">
@@ -94,10 +94,10 @@ const work = await Promise.all(
       <section class="animate space-y-6">
         <div class="flex flex-wrap gap-y-2 items-center justify-between">
           <h2 class="font-semibold text-black dark:text-white">
-            Selected projects
+            精选项目
           </h2>
           <Link href="/projects">
-            All projects
+            全部项目
           </Link>
         </div>
         <ul class="flex flex-col gap-4">
@@ -111,24 +111,24 @@ const work = await Promise.all(
 
       <section class="animate space-y-4">
         <h2 class="font-semibold text-black dark:text-white">
-          Let's talk
+          联系我
         </h2>
         <article>
           <p>
-            Have an idea about products, design, or development? Add your contact details to this template to start the conversation.
+            对产品、设计或开发有什么想法？欢迎与我交流。
           </p>
         </article>
         <ul class="flex flex-wrap gap-2">
           {SOCIALS.filter(social => social.HREF).map(SOCIAL => (
             <li class="flex gap-x-2 text-nowrap">
-              <Link href={SOCIAL.HREF} external aria-label={`${SITE.NAME} on ${SOCIAL.NAME}`}>
+              <Link href={SOCIAL.HREF} external aria-label={`${SITE.NAME} 的 ${SOCIAL.NAME}`}>
                 {SOCIAL.NAME}
               </Link>
               {"/"}
             </li>
           ))}
           {SITE.EMAIL && <li class="line-clamp-1">
-            <Link href={`mailto:${SITE.EMAIL}`} aria-label={`Email ${SITE.NAME}`}>
+            <Link href={`mailto:${SITE.EMAIL}`} aria-label={`给 ${SITE.NAME} 发邮件`}>
               {SITE.EMAIL}
             </Link>
           </li>}

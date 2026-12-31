@@ -6,35 +6,29 @@ export function cn(...inputs: ClassValue[]) {
 }
 
 export function formatDate(date: Date) {
-  return Intl.DateTimeFormat("en-US", {
-    month: "short",
-    day: "2-digit",
-    year: "numeric"
+  return Intl.DateTimeFormat("zh-CN", {
+    year: "numeric",
+    month: "long",
+    day: "numeric"
   }).format(date);
 }
 
 export function readingTime(html: string) {
   const textOnly = html.replace(/<[^>]+>/g, "");
-  const wordCount = textOnly.split(/\s+/).length;
-  const readingTimeMinutes = ((wordCount / 200) + 1).toFixed();
-  return `${readingTimeMinutes} min read`;
+  // 中文按字计数（约 400 字/分钟），英文按词计数（约 200 词/分钟）
+  const cjkCount = (textOnly.match(/[\u3400-\u9fff\uf900-\ufaff]/g) ?? []).length;
+  const wordCount = textOnly.replace(/[\u3400-\u9fff\uf900-\ufaff]/g, " ").split(/\s+/).filter(Boolean).length;
+  const readingTimeMinutes = Math.max(1, Math.round(cjkCount / 400 + wordCount / 200));
+  return `约 ${readingTimeMinutes} 分钟阅读`;
 }
 
 export function dateRange(startDate: Date, endDate?: Date | string): string {
-  const startMonth = startDate.toLocaleString("en-US", { month: "short" });
-  const startYear = startDate.getFullYear().toString();
-  let endMonth;
-  let endYear;
+  const fmt = (d: Date) => `${d.getFullYear()}年${d.getMonth() + 1}月`;
+  let end = "";
 
   if (endDate) {
-    if (typeof endDate === "string") {
-      endMonth = "";
-      endYear = endDate;
-    } else {
-      endMonth = endDate.toLocaleString("en-US", { month: "short" });
-      endYear = endDate.getFullYear().toString();
-    }
+    end = typeof endDate === "string" ? endDate : fmt(endDate);
   }
 
-  return `${startMonth}${startYear} - ${endMonth}${endYear}`;
+  return `${fmt(startDate)} - ${end}`;
 }

@@ -1,7 +1,7 @@
 ---
-company: Independent work · Sample experience
-role: Developer and digital experience designer
+company: 独立工作 · 示例经历
+role: 开发者 / 数字体验设计师
 dateStart: 2024-01-01
-dateEnd: Present
+dateEnd: 至今
 ---
-Building clear, accessible, maintainable digital products for small teams.
+为小团队打造清晰、易用、可维护的数字产品。
